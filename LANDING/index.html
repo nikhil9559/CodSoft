@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#007BFF',
+                        secondary: '#28A745',
+                        accent: '#6610F2',
+                        dark: '#212529',
+                        light: '#F8F9FA'
+                    },
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-slow': 'bounce 3s infinite'
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(45deg, #007BFF, #6610F2);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .stat-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+    </style>
+</head>
+<body class="bg-light text-dark">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold gradient-text">CyberSafe</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#overview" class="hover:text-primary transition-colors">Overview</a>
+                    <a href="#solutions" class="hover:text-primary transition-colors">Solutions</a>
+                    <a href="#statistics" class="hover:text-primary transition-colors">Statistics</a>
+                    <a href="#industries" class="hover:text-primary transition-colors">Industries</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="overview" class="pt-24 pb-12 md:pt-32 md:pb-24">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0 animate-slide-up">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6 gradient-text">Protecting Your Digital World</h1>
+                    <p class="text-xl text-gray-600 mb-8">Comprehensive cybersecurity solutions to safeguard your data, network, and systems from evolving threats.</p>
+                    <div class="flex space-x-4">
+                        <a href="#solutions" class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-opacity-90 transition-all duration-300">Explore Solutions</a>
+                        <a href="#statistics" class="border-2 border-primary text-primary px-8 py-3 rounded-lg hover:bg-primary hover:text-white transition-all duration-300">View Statistics</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center animate-float">
+                    <!-- Placeholder image for hero section -->
+                    <img src="https://placehold.co/600x400/E5E7EB/1F2937?text=Cybersecurity+Illustration" alt="Cybersecurity Illustration" class="w-full max-w-lg rounded-xl shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 gradient-text">Our Solutions & Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Threat Detection Card -->
+                <div class="card-hover bg-white rounded-xl p-6 shadow-lg">
+                    <div class="text-4xl text-primary mb-4"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-xl font-bold mb-4">Threat Detection & Prevention</h3>
+                    <p class="text-gray-600">Proactive measures to identify, analyze, and neutralize cyber threats before they cause damage.</p>
+                </div>
+                
+                <!-- Endpoint Security Card -->
+                <div class="card-hover bg-white rounded-xl p-6 shadow-lg">
+                    <div class="text-4xl text-secondary mb-4"><i class="fas fa-laptop-code"></i></div>
+                    <h3 class="text-xl font-bold mb-4">Endpoint Security</h3>
+                    <p class="text-gray-600">Secure all devices connecting to your network, from laptops to mobile devices, with advanced protection.</p>
+                </div>
+                
+                <!-- Cloud Security Card -->
+                <div class="card-hover bg-white rounded-xl p-6 shadow-lg">
+                    <div class="text-4xl text-accent mb-4"><i class="fas fa-cloud"></i></div>
+                    <h3 class="text-xl font-bold mb-4">Cloud Security</h3>
+                    <p class="text-gray-600">Protect your cloud-based infrastructure and data with robust security protocols and monitoring.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="statistics" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 gradient-text">Cybersecurity Statistics</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- Cyber Attack Growth Chart -->
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <h3 class="text-xl font-bold mb-4">Global Cyber Attack Trends</h3>
+                    <canvas id="cyberChart" width="400" height="300"></canvas>
+                </div>
+                
+                <!-- Statistics Cards -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="stat-card bg-primary text-white rounded-xl p-6">
+                        <h4 class="text-lg font-semibold">Data Breaches</h4>
+                        <p class="text-3xl font-bold">1,500+</p>
+                        <p class="text-sm opacity-80">Reported annually</p>
+                    </div>
+                    <div class="stat-card bg-secondary text-white rounded-xl p-6">
+                        <h4 class="text-lg font-semibold">Average Cost</h4>
+                        <p class="text-3xl font-bold">$4.5M</p>
+                        <p class="text-sm opacity-80">Per data breach</p>
+                    </div>
+                    <div class="stat-card bg-accent text-white rounded-xl p-6">
+                        <h4 class="text-lg font-semibold">Threats Detected</h4>
+                        <p class="text-3xl font-bold">10B+</p>
+                        <p class="text-sm opacity-80">Annually worldwide</p>
+                    </div>
+                    <div class="stat-card bg-gray-800 text-white rounded-xl p-6">
+                        <h4 class="text-lg font-semibold">Market Growth</h4>
+                        <p class="text-3xl font-bold">13.8%</p>
+                        <p class="text-sm opacity-80">Projected CAGR</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Applications Section -->
+    <section id="industries" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 gradient-text">Industries We Protect</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Financial Services -->
+                <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/E5E7EB/1F2937?text=Financial+Services" alt="Financial Services" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Financial Services</h3>
+                        <p class="text-gray-600">Safeguarding sensitive financial data and transactions from cyber fraud.</p>
+                    </div>
+                </div>
+                
+                <!-- E-commerce & Retail -->
+                <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/E5E7EB/1F2937?text=E-commerce" alt="E-commerce & Retail" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">E-commerce & Retail</h3>
+                        <p class="text-gray-600">Protecting customer information and payment systems in online stores.</p>
+                    </div>
+                </div>
+                
+                <!-- Government & Public Sector -->
+                <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/E5E7EB/1F2937?text=Government" alt="Government & Public Sector" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Government & Public Sector</h3>
+                        <p class="text-gray-600">Securing critical public infrastructure and confidential government data.</p>
+                    </div>
+                </div>
+                
+                <!-- Critical Infrastructure -->
+                <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/E5E7EB/1F2937?text=Infrastructure" alt="Critical Infrastructure" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Critical Infrastructure</h3>
+                        <p class="text-gray-600">Ensuring the security of power grids, water systems, and communication networks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CyberSafe</h3>
+                    <p class="text-gray-400">Your partner in a secure digital future.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#overview" class="text-gray-400 hover:text-white transition-colors">Overview</a></li>
+                        <li><a href="#solutions" class="text-gray-400 hover:text-white transition-colors">Solutions</a></li>
+                        <li><a href="#statistics" class="text-gray-400 hover:text-white transition-colors">Statistics</a></li>
+                        <li><a href="#industries" class="text-gray-400 hover:text-white transition-colors">Industries</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Whitepapers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <!-- Social media links from original code -->
+                        
+                        <a href="https://www.linkedin.com/in/nikhil-yadav-b73085370/" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/AmanSingh1705" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 CyberSafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Cyber Attack Growth Chart
+        const ctx = document.getElementById('cyberChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['2020', '2021', '2022', '2023', '2024', '2025 (Est.)'],
+                datasets: [{
+                    label: 'Global Cyber Attacks (Millions)',
+                    data: [150, 220, 310, 450, 600, 780],
+                    borderColor: '#007BFF',
+                    tension: 0.4,
+                    fill: true,
+                    backgroundColor: 'rgba(0, 123, 255, 0.1)'
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Intersection Observer for animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-slide-up');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section > div').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
